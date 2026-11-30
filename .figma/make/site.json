@@ -1,0 +1,10 @@
+{
+  "description": "A clinical-support platform for ACL patients and care teams to manage doctor-approved rehabilitation plans, record exercises and pain, and track recovery progress.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
